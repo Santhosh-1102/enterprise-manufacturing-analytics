@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Logs & generated reports
+logs/*.log
+reports/*.xlsx
+reports/*.pdf
+reports/*.csv
+reports/*.json
+reports/charts/
+
+# Data files (large generated CSVs can be regenerated via script)
+data/raw/*.csv
+data/processed/*.csv
+data/reference/*.csv
+data/reference/*.json
+
+# Environment variables & secrets
+.env
+.env.local
+
+# IDE, testing & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.coverage
+htmlcov/
